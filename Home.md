@@ -1,4 +1,4 @@
-# Tarkvaratehnika projekt
+# Disc golf'i mängude haldamine
 ## Tiimiliikmed: 
 * Carmen Maria Miller IABB164781 
 * Annabel Põder IABB164049	
@@ -9,8 +9,6 @@
 * Aurelia
 * Gradle
 * Springboot
-## Tiimiprojekti teema:
-*  „Disc-golf’i mängude haldamine“
 ## Ajakava:
 	Esmasp: 13.30 - 16.30 
 	Teisip: 14.00 - 15.30 (Harjutustund)
