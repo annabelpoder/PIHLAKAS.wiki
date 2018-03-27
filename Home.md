@@ -5,8 +5,8 @@
 * Ellen Loit IABB164742
 ## Tarkvara: 
 * Github
-* Trello
-* Aurelia
+* IntelliJ
+* React
 * Gradle
 * Springboot
 ## Ajakava:
