@@ -4,3 +4,5 @@ https://drive.google.com/file/d/1JIo-KZcSc4BaXYJdcbH4gKvIHBpYSBYx/view?usp=shari
 https://drive.google.com/file/d/1zLboSz95WpCWQXciOrHiE6jhyRKukjpm/view?usp=sharing
 
 kaks lisadiagrammi: 
+
+https://drive.google.com/open?id=1q5tC4cYknd7WiUdHjTqefJjvc7NUslXu
