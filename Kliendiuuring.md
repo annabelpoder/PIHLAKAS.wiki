@@ -1,6 +1,6 @@
 Google docs, küsimused ja diagrammid : 
 
-https://docs.google.com/forms/d/e/1FAIpQLSfrKPJvjxKfgfNpQRaiYWUml4mlJ4JzoPe0-itDMifghZJFQw/viewform?usp=sf_link
+https://docs.google.com/forms/d/1iSX-5e6GgdporWFeg8UBpxSEnW7pg9vAopWRmAO0eCw/edit?usp=sharing
 
 **Eesmärk**
 
